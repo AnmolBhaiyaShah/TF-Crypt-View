@@ -1,6 +1,6 @@
 # TF Crypt View
 
-A lightweight **x64 Notepad++ plugin** that lets you view, edit, and save encrypted High Moon Studios *Transformers* (`WFC` / `FOC` / `DOTM`) `Coalesced.*` files directly inside a side panel — no need to manually decrypt and re-encrypt files with an external tool every time.
+A lightweight **x64 Notepad++ plugin** that lets you view, edit, and save encrypted High Moon Studios *Transformers* (`WFC` / `FOC` / `DOTM`) & Edge Of Reality's `ROTDS` `Coalesced.*` files directly inside a side panel — no need to manually decrypt and re-encrypt files with an external tool every time.
 
 ---
 
